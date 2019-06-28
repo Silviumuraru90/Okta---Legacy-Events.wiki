@@ -35,4 +35,4 @@ _=> RAW form => Type "1" => All the API's response content, not formatted._<br>
 _=> Detailed Form => Type "2" => All the API's response content, formatted._<br>
 _=> Main Aspects => "3" => Parts of the API's response content, formatted._
 
-8. Program will then auto-re-run, but not ask you again about the _domain_, _subdomain_, it will re-run from the step 3 forward.
+8. Program will then auto-re-run, but not ask you again about the _domain_, _subdomain_, it will re-run from the step 3 onwards.
