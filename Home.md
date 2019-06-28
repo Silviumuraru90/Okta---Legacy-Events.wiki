@@ -3,7 +3,7 @@
 
 ## Instructions:
 
-1. Input an_ API token _created in your org.
+1. Input an _API token_ created in your org.
 
 2. Considering the format for subdomain / domain as being: <tenant>.<okta*>.com<br>
 _=> Input a domain;_<br>
